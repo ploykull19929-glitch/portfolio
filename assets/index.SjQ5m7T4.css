@@ -1305,7 +1305,7 @@ img,video {
 
 @font-face {
     font-family: Montserrat Variable;
-    src: url(/dark-minimal/fonts/montserrat-latin-wght-normal.woff2)format("woff2-variations");
+    src: url(fonts/montserrat-latin-wght-normal.woff2)format("woff2-variations");
     font-weight: 100 900;
     font-style: normal;
     font-display: swap
